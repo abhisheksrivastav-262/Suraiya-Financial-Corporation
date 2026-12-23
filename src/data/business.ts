@@ -27,4 +27,5 @@ export const offerings = [
   ["Workmen Compensation", "Discuss employer cover for eligible workplace injuries."],
   ["Fixed Deposit", "Explore fixed deposit terms and savings options."],
   ["Health Insurance Portability", "Learn about options and conditions for transferring health cover."],
+  ["Advisor Recruitment", "Explore health and life insurance advisor opportunities, training and next steps."],
 ] as const;
