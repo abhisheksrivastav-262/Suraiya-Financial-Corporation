@@ -1,9 +1,9 @@
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { createFileRoute } from "@tanstack/react-router";
 import { useState, type FormEvent, useEffect } from "react";
-import { MapPin, Phone, Send, Check, ArrowUpRight } from "lucide-react";
+import { Mail, MapPin, Phone, Send, Check, ArrowUpRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { offerings } from "@/data/business";
+import { business, offerings } from "@/data/business";
 
 export const Route = createFileRoute("/contact")({
   component: Contact,
@@ -109,6 +109,13 @@ function Contact() {
                 <span>
                   <small>WhatsApp</small>
                   <strong>{phone}</strong>
+                </span>
+              </a>
+              <a href={`mailto:${business.email}`}>
+                <Mail />
+                <span>
+                  <small>Email</small>
+                  <strong>{business.email}</strong>
                 </span>
               </a>
               <div>

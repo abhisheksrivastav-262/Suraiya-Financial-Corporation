@@ -2,6 +2,7 @@ export const business = {
   name: "Suraiya Financial Corporation",
   address: "3rd Floor, Diwadkar Building, Shivaji Chowk, Near Station, Above Agarwal Eye Clinic, Kalyan West",
   phone: "9619221117",
+  email: "suraiyafinancialcorporation@gmail.com",
   tagline: "Your Trust, Our Responsibility",
   founder: "Mohd Kaleem Khan",
 };

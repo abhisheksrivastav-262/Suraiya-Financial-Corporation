@@ -1,7 +1,8 @@
 import { socials } from "@/data/socials";
 import { SocialIcon } from "./SocialIcon";
 import { Link } from "@tanstack/react-router";
-import { MapPin, Phone } from "lucide-react";
+import { Mail, MapPin, Phone } from "lucide-react";
+import { business } from "@/data/business";
 
 const phone1 = "9619221117";
 
@@ -57,6 +58,11 @@ export function Footer() {
             <a href={`tel:${phone1}`} className="footer-phone">
               <Phone />
               <span>{phone1}</span>
+            </a>
+
+            <a href={`mailto:${business.email}`} className="footer-phone">
+              <Mail />
+              <span>{business.email}</span>
             </a>
 
             <div className="footer-address">
