@@ -45,7 +45,7 @@ function About() {
       <section className="page-hero section-ink about-hero" aria-labelledby="about-hero-heading">
         <div className="container about-hero-inner">
           <div className="page-hero-copy" data-reveal>
-            <p className="section-kicker light-kicker">Financial Expert &amp; Wealth Security Planner</p>
+            <p className="section-kicker light-kicker">Founder</p>
             <h1 id="about-hero-heading">About <em>Suraiya Financial Corporation</em></h1>
             <p className="page-hero-sub">Providing personalized financial planning, insurance guidance, and wealth creation strategies for individuals and families across Kalyan West.</p>
             <Button asChild className="gold-button" size="lg">
@@ -53,12 +53,12 @@ function About() {
             </Button>
           </div>
           <div className="about-hero-image" data-reveal>
-            <img src={advisorImage} alt="Suraiya Financial Corporation, Financial Expert and Wealth Security Planner in Kalyan West" width={800} height={900} loading="eager" />
+            <img src={advisorImage} alt="Mohd Kaleem Khan, founder of Suraiya Financial Corporation in Kalyan West" width={800} height={900} loading="eager" />
             <div className="photo-caption">
               <span className="gold-rule" />
               <span>
                 <strong>Suraiya Financial Corporation</strong>
-                <small>Financial Expert &amp; Wealth Security Planner</small>
+                <small>Founder, Suraiya Financial Corporation</small>
               </span>
             </div>
           </div>

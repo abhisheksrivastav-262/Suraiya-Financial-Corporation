@@ -1,4 +1,3 @@
-import { RecruitmentCards } from "@/components/RecruitmentCards";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { serviceOfferings } from "@/data/offerings";
 import { OfferingCard } from "@/components/OfferingCard";
@@ -52,7 +51,7 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "Insurance and financial services from Suraiya Financial Corporation in Kalyan West, including health, life, motor, travel insurance, mutual funds and fixed deposits.",
+          "Insurance and financial services from Suraiya Financial Corporation in Kalyan West, including health, life and motor insurance, advisor licensing guidance, mutual funds and fixed deposits.",
       },
       { property: "og:title", content: "Suraiya Financial Corporation | Financial Expert & Wealth Planner" },
       {
@@ -153,8 +152,8 @@ function Index() {
       <section id="about" className="section section-light about-section">
         <div className="container about-grid">
           <div className="about-photo-frame" data-reveal>
-            <img src={advisorImage} alt="Suraiya Financial Corporation, financial expert and wealth security planner" width={1440} height={1088} loading="lazy" />
-            <div className="photo-caption"><span className="gold-rule" /><span><strong>Suraiya Financial Corporation</strong><small>Financial Expert &amp; Wealth Security Planner</small></span></div>
+            <img src={advisorImage} alt="Mohd Kaleem Khan, founder of Suraiya Financial Corporation" width={1440} height={1088} loading="lazy" />
+            <div className="photo-caption"><span className="gold-rule" /><span><strong>Mohd Kaleem Khan</strong><small>Founder, Suraiya Financial Corporation</small></span></div>
           </div>
           <div className="about-copy" data-reveal>
             <p className="section-kicker">Financial expert</p>
@@ -174,17 +173,6 @@ function Index() {
           <div className="section-heading centered-heading"><p className="section-kicker">Our Offerings</p><h2>Insurance &amp; <em>Financial Services.</em></h2></div>
           <div className="offering-grid">{serviceOfferings.map(service => <OfferingCard key={service.slug} service={service} />)}</div>
           <div className="hero-actions"><Link to="/contact" className="gold-button">Enquire about services <ArrowUpRight /></Link></div>
-        </div>
-      </section>
-
-      <section className="section section-light" id="advisor-recruitment">
-        <div className="container">
-          <div className="section-heading centered-heading">
-            <p className="section-kicker">Careers</p>
-            <h2>Advisor <em>Recruitment.</em></h2>
-            <p>Explore health and life insurance advisor opportunities.</p>
-          </div>
-          <RecruitmentCards showLink />
         </div>
       </section>
 

@@ -5,5 +5,5 @@ const icons = [HeartPulse, Activity, Plane, Umbrella, Users, ShieldCheck, Trendi
 export const serviceOfferings = offerings.map(([name, description], i) => ({
   name, description, slug: name.toLowerCase().replace(/ & /g, "-").replace(/ /g, "-"),
   icon: icons[i] || Shield,
-  photo: `/offering-images/${name.toLowerCase().replace(/ & /g, "-").replace(/ /g, "-")}.webp`,
+  photo: name === "Advisor Licence" ? "/service-photos/planning.webp" : `/offering-images/${name.toLowerCase().replace(/ & /g, "-").replace(/ /g, "-")}.webp`,
 }));

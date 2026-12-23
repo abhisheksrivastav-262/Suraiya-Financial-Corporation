@@ -22,7 +22,7 @@ const phone = "9619221117";
 
 const waUrl = `https://wa.me/91${phone}?text=Hello+Suraiya+Financial+Corporation%2C+I+would+like+to+discuss+my+financial+planning+requirements.`;
 
-const serviceOptions = [...offerings.map(([name]) => name), "Advisor Recruitment", "General Enquiry"];
+const serviceOptions = [...offerings.map(([name]) => name), "General Enquiry"];
 
 function Contact() {
   const [submitted, setSubmitted] = useState(false);
@@ -94,7 +94,7 @@ function Contact() {
           <div className="contact-copy" data-reveal>
             <p className="section-kicker">Reach us</p>
             <h2>Get in Touch<br /><em>With Us.</em></h2>
-            <p>Have questions about insurance, savings, investments or advisor recruitment? Use any of the options below to connect with Suraiya Financial Corporation.</p>
+            <p>Have questions about insurance, savings or investments? Use any of the options below to connect with Suraiya Financial Corporation.</p>
             <div className="contact-details">
               <a href={`tel:${phone}`}>
                 <Phone />

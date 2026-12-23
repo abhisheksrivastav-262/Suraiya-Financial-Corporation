@@ -2968,10 +2968,3 @@ h1 {
 .whatsapp-mark { color: #128c52; vertical-align: middle; }
 .section-navy .whatsapp-mark, .section-ink .whatsapp-mark, .site-nav .whatsapp-mark,
 .final-cta .whatsapp-mark, .brand-hero .whatsapp-mark { color: #59df9e; }
-.recruitment-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1.4rem; }
-.recruitment-grid .recruitment-kicker {
-  color: #a63b29 !important; font-weight: 800; font-size: .75rem;
-  text-transform: uppercase; letter-spacing: .1em; flex: 0;
-}
-.recruitment-more { grid-column: 1 / -1; display: inline-flex; align-items: center; gap: .4rem; color: #a63b29; font-weight: 700; }
-@media (max-width: 650px) { .recruitment-grid { grid-template-columns: 1fr; } }

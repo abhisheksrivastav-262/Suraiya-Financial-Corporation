@@ -32,7 +32,6 @@ const galleryImages = [
   { src: "/gallery/10.webp", label: "Business Recognition" },
   { src: "/gallery/11.webp", label: "Mumbai Blaster Recognition" },
   { src: "/gallery/12.webp", label: "Certificate Award" },
-  { src: "/gallery/13.webp", label: "Advisor Recruitment" },
 ];
 
 function GalleryPage() {
@@ -66,7 +65,7 @@ function GalleryPage() {
               Gallery
             </h1>
             <p className="page-hero-sub" style={{ marginInline: "auto" }}>
-              Insurance and financial services, advisor opportunities, and team achievements.
+              Insurance and financial service posters, and team achievements.
             </p>
           </div>
         </div>
