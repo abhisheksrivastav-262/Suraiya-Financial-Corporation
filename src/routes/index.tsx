@@ -214,17 +214,6 @@ function Index() {
         </div>
       </section>
 
-      {/* WHY SURAIYA FINANCIAL CORPORATION */}
-      <section id="why-us" className="section section-ink why-section">
-        <div className="container">
-          <div className="section-heading centered-heading light-heading" data-reveal><p className="section-kicker light-kicker">The Suraiya Financial Corporation difference</p><h2>Why Choose a Financial<br /><em>Planning Partner?</em></h2></div>
-          <div className="why-grid">
-            {whyItems.map(([title, text], index) => <div className="why-item" key={title} data-reveal><span className="why-index">0{index + 1}</span><div><h3>{title}</h3><p>{text}</p></div><ArrowUpRight /></div>)}
-          </div>
-        </div>
-      </section>
-
-      {/* FINANCIAL LITERACY */}
       <section className="event-section">
         <div className="container event-banner" data-reveal>
           <div className="event-copy"><p className="section-kicker light-kicker">Financial literacy events</p><h2>Make Better<br /><em>Financial Decisions.</em></h2><p>Financial literacy can change the way you save, invest, protect and plan for the future. Knowledge is the foundation of every good financial decision.</p><Button asChild className="light-button"><Link to="/services">Explore Our Offerings <ArrowUpRight /></Link></Button></div>
@@ -238,7 +227,7 @@ function Index() {
           <div className="section-heading centered-heading" data-reveal>
             <p className="section-kicker">Our Gallery</p>
             <h2 id="service-charges-heading">Gallery &amp; <em>Recognition.</em></h2>
-            <p>Explore our service posters, career opportunities and recognition photos. Open any image to view it in full.</p>
+            <p>Explore our service posters and recognition photos. Open any image to view it in full.</p>
           </div>
           <div data-reveal>
             <ImageLightbox images={[...serviceOfferings.map(({ slug, name }) => ({ src: `/offering-images/${slug}.webp`, label: name })), ...suppliedGalleryImages]} />
@@ -268,6 +257,18 @@ function Index() {
           </div>
         </div>
       </section>
+      {/* WHY SURAIYA FINANCIAL CORPORATION */}
+      <section id="why-us" className="section section-ink why-section">
+        <div className="container">
+          <div className="section-heading centered-heading light-heading" data-reveal><p className="section-kicker light-kicker">The Suraiya Financial Corporation difference</p><h2>Why Choose a Financial<br /><em>Planning Partner?</em></h2></div>
+          <div className="why-grid">
+            {whyItems.map(([title, text], index) => <div className="why-item" key={title} data-reveal><span className="why-index">0{index + 1}</span><div><h3>{title}</h3><p>{text}</p></div><ArrowUpRight /></div>)}
+          </div>
+        </div>
+      </section>
+
+      {/* FINANCIAL LITERACY */}
+
     </>
   );
 }
